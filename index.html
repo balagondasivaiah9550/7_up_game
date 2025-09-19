@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Dice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Roll the Dice</h1>
+        <p>Predict the sum of two dice rolls.</p>
+        <div class="dice-container">
+            <div id="dice1" class="dice"></div>
+            <div id="dice2" class="dice"></div>
+        </div>
+        <div class="buttons">
+            <button class="up" onclick="predict('up')">7 Up</button>
+            <button class="down" onclick="predict('down')">7 Down</button>
+            <button class="equal" onclick="predict('equal')">7 Equal</button>
+        </div>
+        <p id="result-text"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
